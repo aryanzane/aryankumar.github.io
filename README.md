@@ -1,2 +1,2 @@
-# aryankumar.github.io
+# aryankumar
 About me
